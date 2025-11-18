@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+}
+
+.header {
+    background: #2a5298;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav-buttons a {
+    text-decoration: none;
+    background: white;
+    color: #2a5298;
+    padding: 8px 15px;
+    border-radius: 6px;
+    margin-left: 10px;
+}
+
+.form-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #2a5298;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.container {
+    width: 70%;
+    background: white;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 8px;
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.footer{
+    text-align: center;
+    padding: 15px;
+    background: #2a5298;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.register{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    padding: 12px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    padding: 12px;
+}
+#detectBtn {
+    background: #2a5298;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 12px;
+    background: #eef2ff;
+    border-left: 4px solid #2a5298;
+    font-size: 18px;
+}
